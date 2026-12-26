@@ -1,0 +1,13 @@
+{
+    "name": "neto/estudos",
+    "description": "estudando",
+    "type": "project",
+    "require": {
+        "mpdf/mpdf": "^6.1"
+    },
+    "authors": [
+        {
+            "name": "neto"
+        }
+    ]
+}
